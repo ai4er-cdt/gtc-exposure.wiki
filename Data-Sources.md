@@ -1,6 +1,7 @@
 ## Previous Exposure Assessments
 * METEOR - https://meteor-project.org/data - The data presents the estimated number of buildings, building area, and rebuilding value at a 15-arcsecond grid resolution (approximately 500 meters at the equator)
 * GEM Global Exposure Database - https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/ - Focusses on Earthquake exposure, data available through OpenQuake https://www.globalquakemodel.org/tools-products
+* Sendai 2015 - https://www.preventionweb.net/files/43291_sendaiframeworkfordrren.pdf - Dry AF
 
 ## Earth Observation Data
 * ESA's Sentinels - https://scihub.copernicus.eu/dhus/#/home - Medium resolution data but free!
