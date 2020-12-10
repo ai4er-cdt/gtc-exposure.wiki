@@ -1,0 +1,17 @@
+## Previous Exposure Assessments
+* METEOR - https://meteor-project.org/data - The data presents the estimated number of buildings, building area, and rebuilding value at a 15-arcsecond grid resolution (approximately 500 meters at the equator)
+* GEM Global Exposure Database - https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/ - Focusses on Earthquake exposure, data available through OpenQuake https://www.globalquakemodel.org/tools-products
+
+## Earth Observation Data
+* ESA's Sentinels - https://scihub.copernicus.eu/dhus/#/home - Medium resolution data but free!
+* * 1 - SAR (Synthetic Aperture Radar) 10-40m resolution (since 2014), time-series repeated data
+* * 2 - Multi-spectral camera (spatial res. 10m since 2016) - not as good as commercial down to 1m, time-series repeated data
+* * 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?)
+* * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
+* Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
+
+## Ground Data
+### Environmental
+* EM-DAT disaster database - https://public.emdat.be/data (You have to register but it's free) - Select disaster type, location and time period and it will download an Excel file
+### Socio-Economic
+* World Bank - https://databank.worldbank.org/source/world-development-indicators/preview/on - Vast array of data since 1960 on country-wide measures (maybe not local enough?)
