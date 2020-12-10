@@ -4,10 +4,10 @@
 
 ## Earth Observation Data
 * ESA's Sentinels - https://scihub.copernicus.eu/dhus/#/home - Medium resolution data but free!
-** 1 - SAR (Synthetic Aperture Radar) 10-40m resolution (since 2014), time-series repeated data
-** 2 - Multi-spectral camera (spatial res. 10m since 2016) - not as good as commercial down to 1m, time-series repeated data
-** 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?)
-** 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
+  * 1 - SAR (Synthetic Aperture Radar) 10-40m resolution (since 2014), time-series repeated data
+  * 2 - Multi-spectral camera (spatial res. 10m since 2016) - not as good as commercial down to 1m, time-series repeated data
+  * 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?)
+  * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
 * Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
 
 ## Ground Data
