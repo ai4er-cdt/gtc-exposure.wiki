@@ -21,6 +21,8 @@
 
 * Other datasets: https://github.com/robmarkcole/satellite-image-deep-learning
 
+* Descartes Labs platform: https://docs.descarteslabs.com/
+
 
 ### Google Earth Engine layers
 * High-Resolution Imagery
