@@ -6,6 +6,9 @@
 
 ## Quantifying Risk
 
+* Cure for catastrophe book (Robert Muir-Wood, 2016) RMS - https://www.amazon.co.uk/Cure-Catastrophe-Manufacturing-Natural-Disasters/dp/1786070057/ref=sr_1_1?crid=1X2HAI4RK2WGS&dchild=1&keywords=the+cure+for+catastrophe&qid=1607684216&sprefix=the+cure+for+ca%2Cstripbooks%2C156&sr=8-1
+
+
 ## Previous localised similar work
 
 * Using CNNs and GANs to detect damages from satalite data-  https://www.researchgate.net/publication/343401516_INFRASTRUCTURE_DEGRADATION_AND_POST-DISASTER_DAMAGE_DETECTION_USING_ANOMALY_DETECTING_GENERATIVE_ADVERSARIAL_NETWORKS/fulltext/5f28467aa6fdcccc43a87a98/INFRASTRUCTURE-DEGRADATION-AND-POST-DISASTER-DAMAGE-DETECTION-USING-ANOMALY-DETECTING-GENERATIVE-ADVERSARIAL-NETWORKS.pdf?origin=publication_detail -
