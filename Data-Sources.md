@@ -10,14 +10,22 @@
   * 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?)
   * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
 * Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
-* High-Resolution Imagery on Google Earth Engine
-   * NAIP: National Agriculture Imagery Program, 1m resolution - 2003-2019 coverage - US only
-   * Planet SkySat Public Ortho Imagery, 0.8m - Very small sample patches over cities worldwide
+* LandSat 8 - 30m resolution - worse resolution than Sentinel but since 2013
+
 * High-Res Disaster Imagery
    * xBD dataset - https://xview2.org/dataset - labelled building damage dataset (no damage to destroyed) - localised data for 50 events (biased to US). Obtained from https://www.maxar.com/open-data
 
 * Non-free high-res
    * [Free sample data from Planet's SkySat](https://info.planet.com/download-free-high-resolution-skysat-image-samples/?utm_source=pulse&utm_medium=social&utm_campaign=get-high-res-sample)
+
+
+### Google Earth Engine layers
+* High-Resolution Imagery
+   * NAIP: National Agriculture Imagery Program, 1m resolution - 2003-2019 coverage - US only
+   * Planet SkySat Public Ortho Imagery, 0.8m - Very small sample patches over cities worldwide
+* Mid-resolution repeated imagery (time-dependent)
+   * LandSat - 30m resolution - worldwide every 2 weeks - since 1999
+   * Sentinel - 10m resolution - worldwide every 10 days - since 2015
 
 ## Ground Data
 ### Buildings databases
