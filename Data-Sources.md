@@ -16,6 +16,9 @@
 * High-Res Disaster Imagery
    * xBD dataset - https://xview2.org/dataset - labelled building damage dataset (no damage to destroyed) - localised data for 50 events (biased to US). Obtained from https://www.maxar.com/open-data
 
+* Non-free high-res
+   * [Free sample data from Planet's SkySat](https://info.planet.com/download-free-high-resolution-skysat-image-samples/?utm_source=pulse&utm_medium=social&utm_campaign=get-high-res-sample)
+
 ## Ground Data
 ### Buildings databases
 * https://3d.bk.tudelft.nl/opendata/opencities/
