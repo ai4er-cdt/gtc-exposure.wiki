@@ -19,6 +19,8 @@
 * Non-free high-res
    * [Free sample data from Planet's SkySat](https://info.planet.com/download-free-high-resolution-skysat-image-samples/?utm_source=pulse&utm_medium=social&utm_campaign=get-high-res-sample)
 
+* Other datasets: https://github.com/robmarkcole/satellite-image-deep-learning
+
 
 ### Google Earth Engine layers
 * High-Resolution Imagery
