@@ -13,6 +13,8 @@
 * High-Resolution Imagery on Google Earth Engine
    * NAIP: National Agriculture Imagery Program, 1m resolution - 2003-2019 coverage - US only
    * Planet SkySat Public Ortho Imagery, 0.8m - Very small sample patches over cities worldwide
+* High-Res Disaster Imagery
+   * xBD dataset - https://xview2.org/dataset - labelled building damage dataset (no damage to destroyed) - localised data for 50 events (biased to US). Obtained from https://www.maxar.com/open-data
 
 ## Ground Data
 ### Buildings databases
