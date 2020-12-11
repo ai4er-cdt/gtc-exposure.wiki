@@ -10,8 +10,13 @@
   * 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?)
   * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
 * Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
+* High-Resolution Imagery on Google Earth Engine
+   * NAIP: National Agriculture Imagery Program, 1m resolution - 2003-2019 coverage - US only
+   * Planet SkySat Public Ortho Imagery, 0.8m - Very small sample patches over cities worldwide
 
 ## Ground Data
+### Buildings databases
+* https://3d.bk.tudelft.nl/opendata/opencities/
 ### Environmental
 * EM-DAT disaster database - https://public.emdat.be/data (You have to register but it's free) - Select disaster type, location and time period and it will download an Excel file
 ### Socio-Economic
