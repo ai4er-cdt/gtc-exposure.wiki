@@ -11,6 +11,7 @@
   * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
 * Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
 * LandSat 8 - 30m resolution - worse resolution than Sentinel but since 2013
+* Modelling Exposure Through Earth Observation Routines (METEOR) https://meteor-project.org/data, https://meteor-project.org/documents/AGU_iPosterSessions.pdf page 10
 
 * High-Res Disaster Imagery
    * xBD dataset - https://xview2.org/dataset - labelled building damage dataset (no damage to destroyed) - localised data for 50 events (biased to US). Obtained from https://www.maxar.com/open-data
@@ -32,5 +33,8 @@
 * https://3d.bk.tudelft.nl/opendata/opencities/
 ### Environmental
 * EM-DAT disaster database - https://public.emdat.be/data (You have to register but it's free) - Select disaster type, location and time period and it will download an Excel file
+* Global Earthquake Model initiative: https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/
+
 ### Socio-Economic
 * World Bank - https://databank.worldbank.org/source/world-development-indicators/preview/on - Vast array of data since 1960 on country-wide measures (maybe not local enough?)
+*Human mobility insights https://www.unacast.com/
