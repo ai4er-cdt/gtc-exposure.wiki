@@ -37,4 +37,4 @@
 
 ### Socio-Economic
 * World Bank - https://databank.worldbank.org/source/world-development-indicators/preview/on - Vast array of data since 1960 on country-wide measures (maybe not local enough?)
-*Human mobility insights https://www.unacast.com/
+* Human mobility insights https://www.unacast.com/
