@@ -32,6 +32,9 @@
    * LandSat - 30m resolution - worldwide every 2 weeks - since 1999
    * Sentinel - 10m resolution - worldwide every 10 days - since 2015
 
+### Benchmark Datasets
+* SARptical, SEN12MS, DynamicEarthNet
+
 ## Ground Data
 ### Buildings databases
 * https://3d.bk.tudelft.nl/opendata/opencities/
