@@ -36,6 +36,7 @@
 ### Buildings databases
 * https://3d.bk.tudelft.nl/opendata/opencities/
 * Open Street Map building footprints - openstreetmap.org
+* https://www.bgu.tum.de/lmf/research/building-footprint-extraction-using-deep-learning/
 
 ### Environmental
 * EM-DAT disaster database - https://public.emdat.be/data (You have to register but it's free) - Select disaster type, location and time period and it will download an Excel file
