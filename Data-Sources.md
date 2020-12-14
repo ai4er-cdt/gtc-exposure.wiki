@@ -36,6 +36,8 @@
 * SARptical, SEN12MS, DynamicEarthNet
 * https://www.bgu.tum.de/en/lmf/research/datasets/tum-dlr-multimodal/ - 
 
+* https://www.descarteslabs.com/standard-data-products/
+
 ## Ground Data
 ### Buildings databases
 * https://3d.bk.tudelft.nl/opendata/opencities/
