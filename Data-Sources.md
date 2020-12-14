@@ -35,6 +35,8 @@
 ## Ground Data
 ### Buildings databases
 * https://3d.bk.tudelft.nl/opendata/opencities/
+* Open Street Map building footprints - openstreetmap.org
+
 ### Environmental
 * EM-DAT disaster database - https://public.emdat.be/data (You have to register but it's free) - Select disaster type, location and time period and it will download an Excel file
 * Global Earthquake Model initiative: https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/
