@@ -4,25 +4,32 @@
 * Sendai 2015 - https://www.preventionweb.net/files/43291_sendaiframeworkfordrren.pdf - Dry AF
 
 ## Earth Observation Data
-* ESA's Sentinels - https://scihub.copernicus.eu/dhus/#/home - Medium resolution data but free!
-  * 1 - SAR (Synthetic Aperture Radar) 10-40m resolution (since 2014), time-series repeated data
-  * 2 - Multi-spectral camera (spatial res. 10m since 2016) - not as good as commercial down to 1m, time-series repeated data
-  * 3 & 6 - Less useful with focus on ocean (maybe useful for island risks?) - Thermal data from 3?
-  * 5 - Less useful with focus on atmosphere (useful relating to climate risks?)
-* Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
-* LandSat 8 - 30m resolution - worse resolution than Sentinel but since 2013
-* Modelling Exposure Through Earth Observation Routines (METEOR) https://meteor-project.org/data, https://meteor-project.org/documents/AGU_iPosterSessions.pdf page 10
-
-* High-Res Disaster Imagery
-   * xBD dataset - https://xview2.org/dataset - labelled building damage dataset (no damage to destroyed) - localised data for 50 events (biased to US). Obtained from https://www.maxar.com/open-data
-
-* Non-free high-res
+### Medium Resolution satellite imagery
+* ESA’s Sentinel - https://scihub.copernicus.eu/dhus/#/home
+  * Access – ESA’s API, ESA SNAP software (http://step.esa.int/main/download/) or Descartes Labs pre-processed (https://docs.descarteslabs.com/), Google Earth Engine (https://developers.google.com/earth-engine/datasets/catalog/sentinel)
+  * Coverage – Global with repeat time ~10 days since 2014 (Sent 1), 2016 (Sent 2)
+  * Resolution – 10m for multi-spectral camera (Sentinel 2); 10-40m for SAR, Synthetic Aperture Radar (Sentinel 1)
+  * Pros – repeat coverage and free access to data
+  * Cons – Resolution too coarse for building specific evaluation
+  * Other Info – Sentinel’s 3 & 6 focus on ocean (maybe useful for island risks?), with thermal data from 3; 5 focusses on atmosphere (useful relating to climate risks?); Other ESA datasets - https://earth.esa.int/eogateway/search?text=&category=Data&
+* NASA’s LandSat
+  * Access – USGS landlook (https://landlook.usgs.gov/landlook/viewer.html) & Descartes Labs platform, Google Earth Engine (https://developers.google.com/earth-engine/datasets/catalog/landsat)
+  * Coverage – Global since 2013 for LandSat 8, since 1999 with worse resolution LandSat 7
+  * Resolution - 30m resolution - worse resolution than Sentinel but since 2013
+  * Pros – repeat coverage since before the beginning of Sentinel
+  * Cons – Low resolution
+### High-Res Disaster Imagery
+* xBD dataset – (https://arxiv.org/pdf/1911.09296.pdf) labelled building damage dataset (no damage -> destroyed) from satellite imagery -https://xview2.org/dataset
+  * Access – Data download from https://www.maxar.com/open-data localised
+  * Coverage - Data for 50 events (biased to US), 850,000 labelled buildings
+  * Resolution – 0.8m image res
+### Other 
    * [Free sample data from Planet's SkySat](https://info.planet.com/download-free-high-resolution-skysat-image-samples/?utm_source=pulse&utm_medium=social&utm_campaign=get-high-res-sample)
+* METEOR (Modelling Exposure Through Earth Observation Routines) - https://meteor-project.org/data, https://meteor-project.org/documents/AGU_iPosterSessions.pdf page 10
 
 * Other datasets: https://github.com/robmarkcole/satellite-image-deep-learning
 
 * Descartes Labs platform: https://docs.descarteslabs.com/
-
 
 ### Google Earth Engine layers
 * High-Resolution Imagery
@@ -34,9 +41,8 @@
 
 ### Benchmark Datasets
 * SARptical, SEN12MS, DynamicEarthNet
-* https://www.bgu.tum.de/en/lmf/research/datasets/tum-dlr-multimodal/ - 
+* https://www.bgu.tum.de/en/lmf/research/datasets/tum-dlr-multimodal/
 
-* https://www.descarteslabs.com/standard-data-products/
 
 ## Ground Data
 ### Buildings databases
