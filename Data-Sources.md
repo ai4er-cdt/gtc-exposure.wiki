@@ -19,7 +19,7 @@
   * Pros – repeat coverage since before the beginning of Sentinel
   * Cons – Low resolution
 ### High-Res Disaster Imagery
-* xBD dataset – (https://arxiv.org/pdf/1911.09296.pdf) labelled building damage dataset (no damage -> destroyed) from satellite imagery -https://xview2.org/dataset
+* xBD dataset – (https://arxiv.org/pdf/1911.09296.pdf) labelled building damage dataset (no damage -> destroyed) from satellite imagery -https://xview2.org/download
   * Access – Data download from https://www.maxar.com/open-data localised
   * Coverage - Data for 50 events (biased to US), 850,000 labelled buildings
   * Resolution – 0.8m image res
