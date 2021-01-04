@@ -1,5 +1,7 @@
 # Wiki Page for Papers
 
+[Literature review - Google Doc](https://docs.google.com/document/d/11B_VVnp5xfm7o5ypRQZx8ulpkdHCN4kmQVI7LhQ7uGw/edit#)
+
 ## Measures of progress
 
 ## Insurance vs humanitarian risk assessments/mapping
