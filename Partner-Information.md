@@ -13,7 +13,9 @@
    * In future countries may need to demonstrate that they are making progress in protection from disasters
 
 # [WTW](https://www.willistowerswatson.com/en-GB) (Willis Towers Watson) - Risk Management/Insurance Brokers
-* Main contact - Hélène Galy
+* Main contact - Hélène Galy, helene.galy@WillisTowersWatson.com
+* Others - Thomson, Marie-Kristina Tina.Thomson@willistowerswatson.com; Foote, Matthew Matthew.Foote@willistowerswatson.com; Simon Solvsten, Simon.Solvsten@WillisTowersWatson.com
+
 ### Summary of intro talk
 *  Matt Foote – Head of Climate risk analysis
    * Earth Obs has never been at the centre for management and response & consistency over the whole globe as needs differ is difficult
