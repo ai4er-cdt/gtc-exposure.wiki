@@ -1,5 +1,5 @@
 # [RMS](https://www.rms.com/) (Risk Management Solutions) - Risk Consultancy
-* Main contact - Richard Muir-Wood
+* Main contact - Richard Muir-Wood - Robert.Muir-Wood@rms.com
 ### Summary of intro talk
 * How to price risk when events occur very rarely?
    * Create virtual history of 50,000 years with hope to capture frequency of event of concern
