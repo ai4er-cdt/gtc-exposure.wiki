@@ -1,3 +1,35 @@
+##Pre/Post Disaster Data for the Caribbean Islands
+### [IRMA-17: COMPREHENSIVE SATELLITE DETECTED BUILDING DAMAGE ASSESSMENT OVERVIEW AS OF 21 SEPTEMBER 2017](https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/assessments/unosat_a3_comprenhensive_satellite_detected_building_damage_assessment_21sept2017.pdf)
+* Pre-event buildings footprint [Baseline Data] found from Humanitarian Open Street Map Data from 13 Sept 2017 (https://www.hotosm.org/tools-and-data) - repositries available but mainly in Java and CSS
+*UNITAR-UNOSAT (https://www.unitar.org/maps) - used in a lot of papers, especially ones focusing on damage classification
+   - Antigua, Anguilla, Barbuda, Turks and Caicos Islands
+*NGA (https://www.nga.mil/index.html) - Commercial 
+   - Bahamas, British Virgin Islands
+*SERTIT (https://sertit.unistra.fr/en/) - Commercial
+   - Saint Barthelemy, Saint Martin
+*COPERNICUS EMS (https://emergency.copernicus.eu/mapping/ems/how-use-service) - need to request access 
+   - Saint Maarten, Saint Barthelemy, Saint Martin
+
+### [Low‑cost UAV surveys of hurricane damage in Dominica: automated processing with co‑registration of pre‑hurricane imagery for change analysis](https://core.ac.uk/download/pdf/294782321.pdf)
+* No obvious direct link to the data but a useful paper
+
+### [EVALUATING HURRICANE RECOVERY IN DOMINICA](http://essay.utwente.nl/83440/1/BrennerFernandes.pdf) 
+* UNDP Housing and Building Assessment Database (https://www.undp.org/content/integrateddigitalassessments/en/home/hbda.html) - not open access
+*ArcMap (https://desktop.arcgis.com/en/arcmap/) - GIS Map
+* Full table of data sources and their uses on page 11
+
+### [Building Damage Detection in Satellite Imagery Using Convolutional Neural Networks](https://arxiv.org/pdf/1910.06444.pdf)
+#### Method: The data generation pipeline: (1) Pre- and post-disaster satellite images are first passed through the building detection model to identify all buildings. (2) Damaged buildings are extracted from manual damage assessments of the region provided by UNOSAT. (3) Negative examples are obtained by removing the buildings tagged as damaged from all detected buildings. (4) Damaged and undamaged examples are normalized, and data augmentation is applied.
+* Digital Globe WorldView 2 and 3 from FirstLook Database
+* Candid Flyover Images from National Oceanic and Atmosphere Administration
+  - Haiti
+
+## Open AI Caribbean Challenge: Mapping Disaster Risk from Aerial Imagery
+* STAC - many STAC catalogs are live including Sentinel and Landsat, full list here (https://stacspec.org/)
+
+## [Low‑cost UAV surveys of hurricane damage in Dominica: automated processing with co‑registration of pre‑hurricane imagery for change analysis](https://core.ac.uk/download/pdf/294782321.pdf#page=30&zoom=100,61,208)
+*looks like a useful paper, they used UAVs, only thing I could find in the paper was this UAViators Humanitarian map (http://uaviators.org/map)
+
 ## Previous Exposure Assessments
 * METEOR - https://meteor-project.org/data - The data presents the estimated number of buildings, building area, and rebuilding value at a 15-arcsecond grid resolution (approximately 500 meters at the equator)
 * GEM Global Exposure Database - https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/ - Focusses on Earthquake exposure, data available through OpenQuake https://www.globalquakemodel.org/tools-products
