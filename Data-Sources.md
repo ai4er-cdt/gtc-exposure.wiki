@@ -24,7 +24,7 @@
 * Candid Flyover Images from National Oceanic and Atmosphere Administration
   - Haiti
 
-## Open AI Caribbean Challenge: Mapping Disaster Risk from Aerial Imagery
+## [Open AI Caribbean Challenge: Mapping Disaster Risk from Aerial Imagery](https://www.drivendata.org/competitions/58/disaster-response-roof-type/page/143/#images)
 * STAC - many STAC catalogs are live including Sentinel and Landsat, full list here (https://stacspec.org/)
 
 ## [Low‑cost UAV surveys of hurricane damage in Dominica: automated processing with co‑registration of pre‑hurricane imagery for change analysis](https://core.ac.uk/download/pdf/294782321.pdf#page=30&zoom=100,61,208)
