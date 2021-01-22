@@ -1,13 +1,13 @@
 ## Pre/Post Disaster Data for the Caribbean Islands
 ### [IRMA-17: COMPREHENSIVE SATELLITE DETECTED BUILDING DAMAGE ASSESSMENT OVERVIEW AS OF 21 SEPTEMBER 2017](https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/assessments/unosat_a3_comprenhensive_satellite_detected_building_damage_assessment_21sept2017.pdf)
 * Pre-event buildings footprint [Baseline Data] found from Humanitarian Open Street Map Data from 13 Sept 2017 (https://www.hotosm.org/tools-and-data) - repositries available but mainly in Java and CSS
-*UNITAR-UNOSAT (https://www.unitar.org/maps) - used in a lot of papers, especially ones focusing on damage classification
+* UNITAR-UNOSAT (https://www.unitar.org/maps) - used in a lot of papers, especially ones focusing on damage classification
    - Antigua, Anguilla, Barbuda, Turks and Caicos Islands
-*NGA (https://www.nga.mil/index.html) - Commercial 
+* NGA (https://www.nga.mil/index.html) - Commercial 
    - Bahamas, British Virgin Islands
-*SERTIT (https://sertit.unistra.fr/en/) - Commercial
+* SERTIT (https://sertit.unistra.fr/en/) - Commercial
    - Saint Barthelemy, Saint Martin
-*COPERNICUS EMS (https://emergency.copernicus.eu/mapping/ems/how-use-service) - need to request access 
+* COPERNICUS EMS (https://emergency.copernicus.eu/mapping/ems/how-use-service) - need to request access 
    - Saint Maarten, Saint Barthelemy, Saint Martin
 
 ### [Low‑cost UAV surveys of hurricane damage in Dominica: automated processing with co‑registration of pre‑hurricane imagery for change analysis](https://core.ac.uk/download/pdf/294782321.pdf)
