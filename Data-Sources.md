@@ -30,6 +30,14 @@
 ### [Low‑cost UAV surveys of hurricane damage in Dominica: automated processing with co‑registration of pre‑hurricane imagery for change analysis](https://core.ac.uk/download/pdf/294782321.pdf#page=30&zoom=100,61,208)
 *looks like a useful paper, they used UAVs, only thing I could find in the paper was this UAViators Humanitarian map (http://uaviators.org/map)
 
+## Browser tools for data download
+* https://earthexplorer.usgs.gov/ - archive NASA and USGS data, nothing for pre-,post- that isn't already in Descartes
+* https://cgt.disasterscharter.org/en - Lots of imagery for various pre/post disaster events - no download or API available
+* https://sertit.unistra.fr/en/rms/ - PDFs of GIS maps of damage
+* https://geohazards-tep.eu/geobrowser/#!&context=Community%2FTerrainMotionDemo - All just Sentinel imagery
+* https://www.unitar.org/maps/countries/29 - Shapefiles of damage assessments
+
+
 ## Previous Exposure Assessments
 * METEOR - https://meteor-project.org/data - The data presents the estimated number of buildings, building area, and rebuilding value at a 15-arcsecond grid resolution (approximately 500 meters at the equator)
 * GEM Global Exposure Database - https://storage.globalquakemodel.org/what/physical-integrated-risk/exposure-database/ - Focusses on Earthquake exposure, data available through OpenQuake https://www.globalquakemodel.org/tools-products
