@@ -18,3 +18,4 @@
 ## Earth Observation
 
 * Super-resolution to increase the spacial resolution of Sentinel-2 images - https://res.mdpi.com/d_attachment/remotesensing/remotesensing-12-02424/article_deploy/remotesensing-12-02424-v2.pdf
+* https://www.ingentaconnect.com/content/asprs/pers/2017/00000083/00000008/art00015;jsessionid=3tej652j70jhu.x-ic-live-01
