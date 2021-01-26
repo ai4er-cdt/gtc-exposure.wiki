@@ -1,4 +1,33 @@
 ## Pre/Post Disaster Data for the Caribbean Islands
+Note: A lot of studies use open street map for pre-disaster data.
+### [xBD Dataset for xView2 Challenge] (Paper: https://arxiv.org/abs/1911.09296) (Challenge:https://xview2.org/)
+- xBD is a new large scale dataset for the advancement of change detection and building damage assessment for humanitarian assistance and disaster recovery research.
+- It includes bounding boxes and labels for environmental factors such as fire, water, and smoke
+- Contains 700,000 building annotations across over 5,000km squared of imagery from 15 countries.
+- Data has been collected over 8 disaster types
+    - Dam Collapse
+    - Earthquake/TsunamiFlood
+    - Landslide
+    - Volcanic Eruption
+    - Wildfire
+    - Wind
+- Includes a Joint Damage Scale that provides guidance and an assessment scale to label building damage in satellite imagery
+    - No Damage
+    - Minor Damage
+    - Major Damage
+    - Destroyed
+- xBD is used to introduce the xView 2.0 challenge
+- All imagery is sourced from DigitalGlobe which is high-resolution at ~0.5m
+    - They are also able to obtain pre- and post-disaster imagery in multi-band 3,4,8 formats
+- Challenge Statement:
+    - xBD provides building polygons, ordinal regression labels for building damage, and multi-class labels for environmental factors that caused the damage. Given training data, the challenge is to create models and methods that can extract building polygons and assess the building damage level
+    of polygons on an ordinal scale. Furthermore, the models and methods must assign an additional multi-class label to each polygon that indicates which natural force caused the damage to the building.
+    - Link to full data information: [https://xview2.org/dataset](https://xview2.org/dataset)
+    - Registered Password: GTCExposure2021
+    - Link to  Data breakdown after registering: [https://xview2.org/download](https://xview2.org/download)
+    - Link to download data: [https://xview2.org/download-links](https://xview2.org/download-links)
+    - They are hugeee so I haven't downloaded yet.
+
 ### [IRMA-17: COMPREHENSIVE SATELLITE DETECTED BUILDING DAMAGE ASSESSMENT OVERVIEW AS OF 21 SEPTEMBER 2017](https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/assessments/unosat_a3_comprenhensive_satellite_detected_building_damage_assessment_21sept2017.pdf)
 * Pre-event buildings footprint [Baseline Data] found from Humanitarian Open Street Map Data from 13 Sept 2017 (https://www.hotosm.org/tools-and-data) - repositries available but mainly in Java and CSS
 * UNITAR-UNOSAT (https://www.unitar.org/maps) - used in a lot of papers, especially ones focusing on damage classification
