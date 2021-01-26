@@ -28,6 +28,23 @@ Note: A lot of studies use open street map for pre-disaster data.
     - Link to download data: [https://xview2.org/download-links](https://xview2.org/download-links)
     - They are hugeee so I haven't downloaded yet.
 
+### [From Satellite Imagery to Disaster Insights] (https://research.fb.com/wp-content/uploads/2018/11/From-Satellite-Imagery-to-Disaster-Insights.pdf?)
+#### Training Data
+
+- Spacenet (30/50cm) - (full list of spacenet datasets and challenges: https://spacenetchallenge.github.io/datasets/datasetHomePage.html)
+- DeepGlobe (50cm) 
+- PlanetLabs (3m)
+
+#### Validation Data
+
+- Hurricane Harvey flood
+    - 143km squared near sugar land, Texas
+- Santa Rosa fire
+    - 120km squared near Santa Rosa, California
+    - found ground truth data from FRAP website from the Californa Department of Forestry and Fire Protection
+- They annotated the data themselves following the procedure describe in the DeepGlobe Paper: *Ilke Demir, Krzysztof Koperski, David Lindenbaum, Guan Pang, Jing Huang, Saikat Basu, Forest Hughes, Devis Tuia, and Ramesh Raskar. Deepglobe 2018: A challenge to parse the earth through satellite images. ArXiv e-prints, 2018.*
+    - this was to identify the roads and buildings in a pixel-wise binary mask
+
 ### [IRMA-17: COMPREHENSIVE SATELLITE DETECTED BUILDING DAMAGE ASSESSMENT OVERVIEW AS OF 21 SEPTEMBER 2017](https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/assessments/unosat_a3_comprenhensive_satellite_detected_building_damage_assessment_21sept2017.pdf)
 * Pre-event buildings footprint [Baseline Data] found from Humanitarian Open Street Map Data from 13 Sept 2017 (https://www.hotosm.org/tools-and-data) - repositries available but mainly in Java and CSS
 * UNITAR-UNOSAT (https://www.unitar.org/maps) - used in a lot of papers, especially ones focusing on damage classification
